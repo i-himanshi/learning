@@ -1,0 +1,40 @@
+body{
+  text-align: center;
+  background-color: bisque;
+  margin: 50px;
+}
+p{
+   font-family:'Plus Jakarta Sans';
+    Courier, monospace;
+   text-align: center;
+   color: rgb(82, 80, 80);
+
+  }
+  h1{
+
+    color: rgb(130, 4, 4);
+   font-family:'Black Ops one'; 
+   Courier; monospace;
+   text-align: center;
+
+
+  }
+  a{
+    color: rgb(141, 3, 3);
+  }
+  a:hover{
+    cursor:pointer;
+    color:hotpink;
+    text-decoration: none;
+  }
+  #xyz{
+    color: rgb(182, 8, 156);
+    font-weight: bold;
+    font-size: 53px;
+  }
+  img{
+    width: 200px;
+    height: 200px;
+    border-radius: 100px;
+
+  }

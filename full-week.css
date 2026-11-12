@@ -1,0 +1,30 @@
+h1 {
+  font-size: 45px;
+  margin: 52px;
+}
+a {
+  padding: 22px;
+  border: 1px solid rgb(246, 240, 241);
+  color: rgb(246, 240, 241);
+  background-color: deeppink;
+  border-radius: 5px;
+}
+a:hover {
+  color: goldenrod;
+  text-decoration: none;
+  background-color: darkmagenta;
+}
+
+ol {
+  color: brown;
+  width: 500px;
+  padding: 0;
+  margin: 36px auto;
+  list-style: none;
+}
+li {
+  margin: 32px;
+  padding: 16px;
+  background-color: rgb(223, 136, 124);
+  border-radius: 6px;
+}
